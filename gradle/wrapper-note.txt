@@ -1,0 +1,1 @@
+Si Android Studio no genera el wrapper al abrir el proyecto, usa Gradle 8.9 (File > Settings > Build > Gradle).
